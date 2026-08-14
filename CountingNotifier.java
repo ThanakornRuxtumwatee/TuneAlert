@@ -20,7 +20,7 @@ public final class CountingNotifier implements Notifier {
      * @throws IllegalArgumentException เมื่อ inner เป็น null
      */
     public CountingNotifier(Notifier inner) {
-        // TODO(3.2): validate แล้วเก็บ inner
+        // TODO(3.2): validate แล้วเก็บ inner  
         if (inner == null) {
             throw new IllegalArgumentException("Inner notifier error");
         }

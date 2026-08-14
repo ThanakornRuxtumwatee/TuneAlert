@@ -14,7 +14,6 @@ public enum Priority {
 
     // TODO(2.2): เพิ่ม private final field และ constructor เก็บ level
     private final int level;
-
     Priority(int level) {
         this.level = level;
     }
